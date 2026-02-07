@@ -1,0 +1,7 @@
+{
+  "name": "Carepass",
+  "description": "Plataforma que veio para desburocratizar o mundo dos benefícios, conectando cadeira vazia com cliente e previsibilidade!\n\n Qual é o melhor benefício se não for beneficiar você mesmo?",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
